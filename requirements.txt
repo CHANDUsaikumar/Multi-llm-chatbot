@@ -1,0 +1,11 @@
+# Runtime dependencies for the demo application.
+# Pin versions to a reasonable, recent set for reproducibility — adjust if you
+# need newer or older releases for your environment.
+gradio>=3.0
+transformers>=4.30
+torch>=2.0  # required backend for many transformers; if you use MPS or CPU-only, adjust accordingly
+scikit-learn>=1.2
+joblib>=1.2
+
+# Optional (for better summarization/large-model support):
+# accelerate
